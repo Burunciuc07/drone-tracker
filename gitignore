@@ -1,0 +1,114 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+.virtualenv/
+
+# PyCharm
+.idea/
+
+# VSCode
+.vscode/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# PyTorch / Deep Learning
+*.pt
+*.pth
+*.onnx
+*.pb
+*.tflite
+*.engine
+*.torchscript
+*.mlmodel
+
+# Ultralytics YOLO specific
+runs/
+weights/
+wandb/
+*.yaml
+!data.yaml
+!**/data.yaml
+
+# Dataset (keep structure, ignore large files)
+dataset/train/images/*.jpg
+dataset/train/images/*.jpeg
+dataset/train/images/*.png
+dataset/valid/images/*.jpg
+dataset/valid/images/*.jpeg
+dataset/valid/images/*.png
+dataset/test/images/*.jpg
+dataset/test/images/*.jpeg
+dataset/test/images/*.png
+
+# Keep label files but ignore if too large
+# dataset/*/labels/*.txt
+
+# Input/Output folders (user data)
+input/*.mp4
+input/*.avi
+input/*.mov
+input/*.jpg
+input/*.jpeg
+input/*.png
+output/*.mp4
+output/*.avi
+output/*.jpg
+output/*.jpeg
+output/*.png
+
+# Keep folder structure with .gitkeep
+!input/.gitkeep
+!output/.gitkeep
+
+# OS
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
+logs/
+
+# Temporary files
+*.tmp
+*.bak
+*.cache
+
+# Large model files (optional - comment out if you want to track small models)
+*.safetensors
+
+# Roboflow downloads
+roboflow/
+
+# SAHI cache
+.sahi_cache/

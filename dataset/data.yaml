@@ -1,0 +1,7 @@
+names:
+- drone
+nc: 1
+path: C:\Users\butuc\hack\AEGIS_COMMAND\drone-tracker\dataset
+test: test/images
+train: train/images
+val: valid/images
